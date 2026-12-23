@@ -1,6 +1,6 @@
 # Age-Structured Optimal Priority Vaccination, Simpson's Paradox in Crude VE, and Metapopulation Border-Control Thresholds (Lean 4 & OWID/JHU Validation)
 
-[![Verify Lean 4](https://github.com/sntntHb/epi-age-structured-vaccination-metapop-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/epi-age-structured-vaccination-metapop-lean4/actions/workflows/verify.yml)
+[![Verify Lean 4](https://github.com/sntntHb/epi-age-structured-vaccination-metapop-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/epi-age-structured-vaccination-metapop-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25569446.svg)](https://doi.org/10.5281/zenodo.25569446)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A standalone Lean 4.36.0 mathematical epidemiology formalization and reproducible multi-country open-data validation study covering:
@@ -35,3 +35,7 @@ python3 scripts/generate_figures.py
 
 - Manuscript: [`paper/PAPER.md`](paper/PAPER.md) | [`paper/manuscript.tex`](paper/manuscript.tex) | [`paper/manuscript.pdf`](paper/manuscript.pdf)
 - Vector SVGs: [`figures/fig1_elderly_vax_and_cfr_collapse.svg`](figures/fig1_elderly_vax_and_cfr_collapse.svg), [`figures/fig2_priority_phase_transition.svg`](figures/fig2_priority_phase_transition.svg), [`figures/fig3_simpsons_paradox_ve.svg`](figures/fig3_simpsons_paradox_ve.svg), [`figures/fig4_global_seeding_border_delay.svg`](figures/fig4_global_seeding_border_delay.svg)
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25569446`](https://doi.org/10.5281/zenodo.25569446)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25569445`](https://doi.org/10.5281/zenodo.25569445)
