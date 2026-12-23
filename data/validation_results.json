@@ -1,0 +1,487 @@
+{
+  "generated_utc": "2026-12-23T14:03:53.029478+00:00",
+  "datasets": {
+    "owid_vax_by_age": {
+      "name": "Our World in Data (OWID) COVID-19 Vaccinations by Age Group",
+      "url": "https://raw.githubusercontent.com/owid/covid-19-data/master/public/data/vaccinations/vaccinations-by-age-group.csv",
+      "citation": "Mathieu, E., Ritchie, H., Ortiz-Ospina, E., et al. (2021). A global database of COVID-19 vaccinations. Nature Human Behaviour, 5, 947-953.",
+      "bytes": 3027314,
+      "sha256": "d9c16f267643e4fa8b5655a69fd12ec2323dddfa7ed033d8a6746a86a39caa6c",
+      "rows": 73291
+    },
+    "jhu_global_confirmed": {
+      "name": "JHU CSSE COVID-19 Global Confirmed Time Series",
+      "url": "https://raw.githubusercontent.com/CSSEGISandData/COVID-19/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_confirmed_global.csv",
+      "citation": "Dong, E., Du, H., & Gardner, L. (2020). An interactive web-based dashboard to track COVID-19 in real time. The Lancet Infectious Diseases, 20(5), 533-534.",
+      "bytes": 1819904,
+      "sha256": "e6234a59eec4359d2577358b5220e1a7e3da74c162913cdb7d882db1413f98c2",
+      "rows": 289
+    },
+    "jhu_global_deaths": {
+      "name": "JHU CSSE COVID-19 Global Deaths Time Series",
+      "url": "https://raw.githubusercontent.com/CSSEGISandData/COVID-19/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_global.csv",
+      "citation": "Dong, E., Du, H., & Gardner, L. (2020). JHU CSSE COVID-19 Data Repository (Global Deaths).",
+      "bytes": 1255258,
+      "sha256": "4e87757a3e059c45650a1e1856614f8e339ee3c70653c378a7ba6f7b0ee8c72e",
+      "rows": 289
+    }
+  },
+  "test1_elderly_first_asymmetry_june2021": [
+    {
+      "country": "Norway",
+      "young_group": "18-24",
+      "young_full_vax_pct": 8.4,
+      "age_70_79_full_vax_pct": 92.2,
+      "age_80plus_full_vax_pct": 90.8,
+      "elderly70_minus_young_pp": 83.8,
+      "census_gt100_flag": false
+    },
+    {
+      "country": "Spain",
+      "young_group": "18-24",
+      "young_full_vax_pct": 6.2,
+      "age_70_79_full_vax_pct": 94.5,
+      "age_80plus_full_vax_pct": 100.0,
+      "elderly70_minus_young_pp": 88.2,
+      "census_gt100_flag": true
+    },
+    {
+      "country": "Denmark",
+      "young_group": "18-24",
+      "young_full_vax_pct": 3.5,
+      "age_70_79_full_vax_pct": 95.0,
+      "age_80plus_full_vax_pct": 104.2,
+      "elderly70_minus_young_pp": 91.5,
+      "census_gt100_flag": true
+    },
+    {
+      "country": "Sweden",
+      "young_group": "18-24",
+      "young_full_vax_pct": 6.3,
+      "age_70_79_full_vax_pct": 82.3,
+      "age_80plus_full_vax_pct": 83.3,
+      "elderly70_minus_young_pp": 76.0,
+      "census_gt100_flag": false
+    },
+    {
+      "country": "Italy",
+      "young_group": "18-24",
+      "young_full_vax_pct": 10.2,
+      "age_70_79_full_vax_pct": 53.4,
+      "age_80plus_full_vax_pct": 87.1,
+      "elderly70_minus_young_pp": 43.2,
+      "census_gt100_flag": false
+    },
+    {
+      "country": "Belgium",
+      "young_group": "18-24",
+      "young_full_vax_pct": 10.1,
+      "age_70_79_full_vax_pct": 76.0,
+      "age_80plus_full_vax_pct": 104.1,
+      "elderly70_minus_young_pp": 65.9,
+      "census_gt100_flag": true
+    },
+    {
+      "country": "France",
+      "young_group": "18-24",
+      "young_full_vax_pct": 8.8,
+      "age_70_79_full_vax_pct": 69.9,
+      "age_80plus_full_vax_pct": 71.3,
+      "elderly70_minus_young_pp": 61.0,
+      "census_gt100_flag": false
+    }
+  ],
+  "test2_cfr_collapse_pre_vs_post_vax": [
+    {
+      "country": "United Kingdom",
+      "cfr_2020_pct": 3.81,
+      "cfr_h2_2021_pct": 0.28,
+      "cfr_h1_2022_pct": 0.24,
+      "cfr_change_2020_to_h2_2021_pct": -92.7
+    },
+    {
+      "country": "Belgium",
+      "cfr_2020_pct": 3.02,
+      "cfr_h2_2021_pct": 0.31,
+      "cfr_h1_2022_pct": 0.17,
+      "cfr_change_2020_to_h2_2021_pct": -89.8
+    },
+    {
+      "country": "Spain",
+      "cfr_2020_pct": 2.64,
+      "cfr_h2_2021_pct": 0.34,
+      "cfr_h1_2022_pct": 0.29,
+      "cfr_change_2020_to_h2_2021_pct": -86.9
+    },
+    {
+      "country": "France",
+      "cfr_2020_pct": 2.42,
+      "cfr_h2_2021_pct": 0.32,
+      "cfr_h1_2022_pct": 0.12,
+      "cfr_change_2020_to_h2_2021_pct": -86.9
+    },
+    {
+      "country": "Switzerland",
+      "cfr_2020_pct": 1.74,
+      "cfr_h2_2021_pct": 0.23,
+      "cfr_h1_2022_pct": 0.07,
+      "cfr_change_2020_to_h2_2021_pct": -86.8
+    },
+    {
+      "country": "Sweden",
+      "cfr_2020_pct": 2.0,
+      "cfr_h2_2021_pct": 0.3,
+      "cfr_h1_2022_pct": 0.32,
+      "cfr_change_2020_to_h2_2021_pct": -84.8
+    },
+    {
+      "country": "Italy",
+      "cfr_2020_pct": 3.52,
+      "cfr_h2_2021_pct": 0.53,
+      "cfr_h1_2022_pct": 0.25,
+      "cfr_change_2020_to_h2_2021_pct": -85.1
+    },
+    {
+      "country": "Denmark",
+      "cfr_2020_pct": 0.79,
+      "cfr_h2_2021_pct": 0.14,
+      "cfr_h1_2022_pct": 0.14,
+      "cfr_change_2020_to_h2_2021_pct": -81.7
+    },
+    {
+      "country": "Norway",
+      "cfr_2020_pct": 0.88,
+      "cfr_h2_2021_pct": 0.19,
+      "cfr_h1_2022_pct": 0.19,
+      "cfr_change_2020_to_h2_2021_pct": -77.9
+    },
+    {
+      "country": "Japan",
+      "cfr_2020_pct": 1.48,
+      "cfr_h2_2021_pct": 0.38,
+      "cfr_h1_2022_pct": 0.17,
+      "cfr_change_2020_to_h2_2021_pct": -74.0
+    },
+    {
+      "country": "Germany",
+      "cfr_2020_pct": 1.92,
+      "cfr_h2_2021_pct": 0.61,
+      "cfr_h1_2022_pct": 0.14,
+      "cfr_change_2020_to_h2_2021_pct": -68.2
+    },
+    {
+      "country": "Korea, South",
+      "cfr_2020_pct": 1.55,
+      "cfr_h2_2021_pct": 0.76,
+      "cfr_h1_2022_pct": 0.11,
+      "cfr_change_2020_to_h2_2021_pct": -51.3
+    },
+    {
+      "country": "US",
+      "cfr_2020_pct": 1.73,
+      "cfr_h2_2021_pct": 1.06,
+      "cfr_h1_2022_pct": 0.59,
+      "cfr_change_2020_to_h2_2021_pct": -38.7
+    },
+    {
+      "country": "Chile",
+      "cfr_2020_pct": 2.73,
+      "cfr_h2_2021_pct": 2.63,
+      "cfr_h1_2022_pct": 0.89,
+      "cfr_change_2020_to_h2_2021_pct": -3.5
+    }
+  ],
+  "test3_simpsons_paradox_grid": [
+    {
+      "ifr_ratio_phi2_phi1": 10,
+      "true_ve_pct": 70.0,
+      "crude_ve_at_v2_85_pct": -57.06,
+      "crude_ve_at_v2_90_pct": -74.48,
+      "sign_reversal_at_v2_90": true
+    },
+    {
+      "ifr_ratio_phi2_phi1": 10,
+      "true_ve_pct": 80.0,
+      "crude_ve_at_v2_85_pct": -4.71,
+      "crude_ve_at_v2_90_pct": -16.32,
+      "sign_reversal_at_v2_90": true
+    },
+    {
+      "ifr_ratio_phi2_phi1": 10,
+      "true_ve_pct": 90.0,
+      "crude_ve_at_v2_85_pct": 47.65,
+      "crude_ve_at_v2_90_pct": 41.84,
+      "sign_reversal_at_v2_90": false
+    },
+    {
+      "ifr_ratio_phi2_phi1": 30,
+      "true_ve_pct": 70.0,
+      "crude_ve_at_v2_85_pct": -187.78,
+      "crude_ve_at_v2_90_pct": -254.48,
+      "sign_reversal_at_v2_90": true
+    },
+    {
+      "ifr_ratio_phi2_phi1": 30,
+      "true_ve_pct": 80.0,
+      "crude_ve_at_v2_85_pct": -91.85,
+      "crude_ve_at_v2_90_pct": -136.32,
+      "sign_reversal_at_v2_90": true
+    },
+    {
+      "ifr_ratio_phi2_phi1": 30,
+      "true_ve_pct": 90.0,
+      "crude_ve_at_v2_85_pct": 4.07,
+      "crude_ve_at_v2_90_pct": -18.16,
+      "sign_reversal_at_v2_90": true
+    },
+    {
+      "ifr_ratio_phi2_phi1": 50,
+      "true_ve_pct": 70.0,
+      "crude_ve_at_v2_85_pct": -247.84,
+      "crude_ve_at_v2_90_pct": -350.75,
+      "sign_reversal_at_v2_90": true
+    },
+    {
+      "ifr_ratio_phi2_phi1": 50,
+      "true_ve_pct": 80.0,
+      "crude_ve_at_v2_85_pct": -131.89,
+      "crude_ve_at_v2_90_pct": -200.5,
+      "sign_reversal_at_v2_90": true
+    },
+    {
+      "ifr_ratio_phi2_phi1": 50,
+      "true_ve_pct": 90.0,
+      "crude_ve_at_v2_85_pct": -15.95,
+      "crude_ve_at_v2_90_pct": -50.25,
+      "sign_reversal_at_v2_90": true
+    },
+    {
+      "ifr_ratio_phi2_phi1": 100,
+      "true_ve_pct": 70.0,
+      "crude_ve_at_v2_85_pct": -313.23,
+      "crude_ve_at_v2_90_pct": -467.56,
+      "sign_reversal_at_v2_90": true
+    },
+    {
+      "ifr_ratio_phi2_phi1": 100,
+      "true_ve_pct": 80.0,
+      "crude_ve_at_v2_85_pct": -175.48,
+      "crude_ve_at_v2_90_pct": -278.37,
+      "sign_reversal_at_v2_90": true
+    },
+    {
+      "ifr_ratio_phi2_phi1": 100,
+      "true_ve_pct": 90.0,
+      "crude_ve_at_v2_85_pct": -37.74,
+      "crude_ve_at_v2_90_pct": -89.19,
+      "sign_reversal_at_v2_90": true
+    }
+  ],
+  "test4_global_seeding_and_border_delay": {
+    "n_countries": 186,
+    "min_day": 0,
+    "q25_day": 44.0,
+    "median_day": 54.0,
+    "q75_day": 67.0,
+    "max_day": 154,
+    "seeded_by_day65_count": 138,
+    "seeded_by_day65_pct": 74.2,
+    "arrival_cdf": [
+      {
+        "day": 0,
+        "seeded_countries": 1,
+        "seeded_pct": 0.54
+      },
+      {
+        "day": 5,
+        "seeded_countries": 1,
+        "seeded_pct": 0.54
+      },
+      {
+        "day": 10,
+        "seeded_countries": 7,
+        "seeded_pct": 3.76
+      },
+      {
+        "day": 15,
+        "seeded_countries": 11,
+        "seeded_pct": 5.91
+      },
+      {
+        "day": 20,
+        "seeded_countries": 14,
+        "seeded_pct": 7.53
+      },
+      {
+        "day": 25,
+        "seeded_countries": 14,
+        "seeded_pct": 7.53
+      },
+      {
+        "day": 30,
+        "seeded_countries": 17,
+        "seeded_pct": 9.14
+      },
+      {
+        "day": 35,
+        "seeded_countries": 21,
+        "seeded_pct": 11.29
+      },
+      {
+        "day": 40,
+        "seeded_countries": 29,
+        "seeded_pct": 15.59
+      },
+      {
+        "day": 45,
+        "seeded_countries": 49,
+        "seeded_pct": 26.34
+      },
+      {
+        "day": 50,
+        "seeded_countries": 75,
+        "seeded_pct": 40.32
+      },
+      {
+        "day": 55,
+        "seeded_countries": 106,
+        "seeded_pct": 56.99
+      },
+      {
+        "day": 60,
+        "seeded_countries": 128,
+        "seeded_pct": 68.82
+      },
+      {
+        "day": 65,
+        "seeded_countries": 138,
+        "seeded_pct": 74.19
+      },
+      {
+        "day": 70,
+        "seeded_countries": 152,
+        "seeded_pct": 81.72
+      },
+      {
+        "day": 75,
+        "seeded_countries": 162,
+        "seeded_pct": 87.1
+      },
+      {
+        "day": 80,
+        "seeded_countries": 168,
+        "seeded_pct": 90.32
+      },
+      {
+        "day": 85,
+        "seeded_countries": 173,
+        "seeded_pct": 93.01
+      },
+      {
+        "day": 90,
+        "seeded_countries": 174,
+        "seeded_pct": 93.55
+      },
+      {
+        "day": 95,
+        "seeded_countries": 176,
+        "seeded_pct": 94.62
+      },
+      {
+        "day": 100,
+        "seeded_countries": 180,
+        "seeded_pct": 96.77
+      },
+      {
+        "day": 105,
+        "seeded_countries": 181,
+        "seeded_pct": 97.31
+      },
+      {
+        "day": 110,
+        "seeded_countries": 182,
+        "seeded_pct": 97.85
+      },
+      {
+        "day": 115,
+        "seeded_countries": 184,
+        "seeded_pct": 98.92
+      },
+      {
+        "day": 120,
+        "seeded_countries": 184,
+        "seeded_pct": 98.92
+      },
+      {
+        "day": 125,
+        "seeded_countries": 184,
+        "seeded_pct": 98.92
+      },
+      {
+        "day": 130,
+        "seeded_countries": 184,
+        "seeded_pct": 98.92
+      },
+      {
+        "day": 135,
+        "seeded_countries": 184,
+        "seeded_pct": 98.92
+      },
+      {
+        "day": 140,
+        "seeded_countries": 184,
+        "seeded_pct": 98.92
+      },
+      {
+        "day": 145,
+        "seeded_countries": 184,
+        "seeded_pct": 98.92
+      },
+      {
+        "day": 150,
+        "seeded_countries": 184,
+        "seeded_pct": 98.92
+      },
+      {
+        "day": 155,
+        "seeded_countries": 186,
+        "seeded_pct": 100.0
+      },
+      {
+        "day": 160,
+        "seeded_countries": 186,
+        "seeded_pct": 100.0
+      }
+    ],
+    "border_ban_delay_table": [
+      {
+        "travel_reduction_pct": 50,
+        "residual_theta": 0.5,
+        "delay_days_r015": 4.6,
+        "delay_days_r020": 3.5,
+        "delay_days_r025": 2.8
+      },
+      {
+        "travel_reduction_pct": 90,
+        "residual_theta": 0.1,
+        "delay_days_r015": 15.4,
+        "delay_days_r020": 11.5,
+        "delay_days_r025": 9.2
+      },
+      {
+        "travel_reduction_pct": 99,
+        "residual_theta": 0.01,
+        "delay_days_r015": 30.7,
+        "delay_days_r020": 23.0,
+        "delay_days_r025": 18.4
+      },
+      {
+        "travel_reduction_pct": 99.9,
+        "residual_theta": 0.001,
+        "delay_days_r015": 46.1,
+        "delay_days_r020": 34.5,
+        "delay_days_r025": 27.6
+      }
+    ]
+  }
+}

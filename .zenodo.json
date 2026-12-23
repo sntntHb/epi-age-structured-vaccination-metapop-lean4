@@ -1,0 +1,30 @@
+{
+  "title": "Age-Structured Optimal Priority Vaccination, Simpson's Paradox in Crude Vaccine Effectiveness, and Metapopulation Border-Control Thresholds: Lean 4 Formalization and OWID/JHU Multi-Country Open-Data Validation",
+  "upload_type": "software",
+  "description": "<p>This repository provides a standalone Lean 4.36.0 formalization and multi-country open-data validation study of four core results in age-structured and metapopulation mathematical epidemiology: (1) the exact 2×2 next-generation matrix (NGM) M-matrix elimination criterion, (2) the scarce-vaccine priority phase transition between Core-First transmission suppression and Elderly-First direct mortality protection, (3) universal Simpson's Paradox underestimation and sign reversal in crude vaccine effectiveness (VE), and (4) 2-patch metapopulation border-control ceilings.</p><p>The standalone <code>Init</code>-only Lean 4.36.0 file (<code>AgeStructuredVaccinationMetapop.lean</code>, 1,697 lines, 165 theorems, 42 definitions, 503 audited declarations, 0 external imports, 0 warnings, standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only) proves Core-First transmission dominance, the exact mortality crossover threshold Φ_crit = a_1 / (a_2 (1 − κ)), universal crude VE underestimation (crudeVE &lt; e) with a certified negative-crude-VE witness despite +70% true efficacy in every age group, and supercritical patch unstoppability under travel bans, cross-checked by 10,000 exact-rational trials (<code>verify_all.py</code>).</p><p>Accompanying the formal theory (release <code>v1.0.0</code>), <code>scripts/validate_open_data.py</code> evaluates these mechanisms against public OWID Vaccinations by Age Group (73,291 rows) and JHU CSSE Global Confirmed &amp; Deaths (186 countries), documenting +61 to +84 pp June 2021 elderly-first gaps, 68%–93% CFR declines across high-elderly-uptake European nations, 74.2% global seeding within 65 days (median Day 54), and explicit empirical caveats (testing/clinical-care/immunity confounders, Chile's vaccine-platform difference, and OWID 80+ census denominator lag). Includes full manuscript, LaTeX source, compiled PDF, and four vector SVG figures.</p>",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "mathematical epidemiology",
+    "Lean 4",
+    "formal verification",
+    "vaccine prioritization",
+    "next-generation matrix",
+    "Simpson's paradox",
+    "metapopulation",
+    "border control",
+    "open-data validation"
+  ],
+  "license": "mit",
+  "version": "v1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sntntHb/epi-age-structured-vaccination-metapop-lean4",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

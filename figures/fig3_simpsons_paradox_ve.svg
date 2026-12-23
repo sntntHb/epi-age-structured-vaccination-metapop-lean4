@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+  <title>Figure 3: Simpson's Paradox in Crude Vaccine Effectiveness</title>
+  <rect width="760" height="400" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2937; }
+    .title { font-size: 14.5px; font-weight: 700; }
+    .subtitle { font-size: 10.6px; fill: #4b5563; }
+    .axis-label { font-size: 11px; font-weight: 600; }
+    .tick { font-size: 9.6px; fill: #374151; }
+    .legend { font-size: 9.6px; }
+    .note { font-size: 9.2px; fill: #4b5563; }
+  </style>
+
+  <text x="20" y="24" class="title">Figure 3. Exact Simpson’s Paradox in Crude Population VE Under Elderly-First Uptake</text>
+  <text x="20" y="40" class="subtitle">True stratum-specific VE is identical in BOTH age groups (n₁=80%, n₂=20%, v₁=10%), yet crude VE collapses and flips NEGATIVE as elderly uptake v₂ rises.</text>
+  <rect x="65" y="65" width="315" height="270" fill="#f9fafb" stroke="#d1d5db"/>
+  <line x1="65" y1="335.0" x2="380" y2="335.0" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="59" y="338.0" text-anchor="end" class="tick">-100%</text>
+  <line x1="65" y1="267.5" x2="380" y2="267.5" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="59" y="270.5" text-anchor="end" class="tick">-50%</text>
+  <line x1="65" y1="200.0" x2="380" y2="200.0" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <text x="59" y="203.0" text-anchor="end" class="tick">0%</text>
+  <line x1="65" y1="132.5" x2="380" y2="132.5" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="59" y="135.5" text-anchor="end" class="tick">50%</text>
+  <line x1="65" y1="105.5" x2="380" y2="105.5" stroke="#0f766e" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <text x="59" y="108.5" text-anchor="end" class="tick">70%</text>
+  <line x1="65" y1="65.0" x2="380" y2="65.0" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="59" y="68.0" text-anchor="end" class="tick">100%</text>
+  <line x1="65.0" y1="335" x2="65.0" y2="339" stroke="#374151"/>
+  <text x="65.0" y="351" text-anchor="middle" class="tick">10%</text>
+  <line x1="139.1" y1="335" x2="139.1" y2="339" stroke="#374151"/>
+  <text x="139.1" y="351" text-anchor="middle" class="tick">30%</text>
+  <line x1="213.2" y1="335" x2="213.2" y2="339" stroke="#374151"/>
+  <text x="213.2" y="351" text-anchor="middle" class="tick">50%</text>
+  <line x1="287.4" y1="335" x2="287.4" y2="339" stroke="#374151"/>
+  <text x="287.4" y="351" text-anchor="middle" class="tick">70%</text>
+  <line x1="361.5" y1="335" x2="361.5" y2="339" stroke="#374151"/>
+  <text x="361.5" y="351" text-anchor="middle" class="tick">90%</text>
+  <polyline points="65.0,105.5 72.4,110.0 79.8,114.4 87.2,118.5 94.6,122.5 102.1,126.4 109.5,130.3 116.9,134.0 124.3,137.6 131.7,141.2 139.1,144.8 146.5,148.3 153.9,151.9 161.4,155.4 168.8,158.9 176.2,162.5 183.6,166.0 191.0,169.6 198.4,173.3 205.8,177.0 213.2,180.8 220.6,184.7 228.1,188.7 235.5,192.8 242.9,197.1 250.3,201.4 257.7,205.9 265.1,210.6 272.5,215.5 279.9,220.6 287.4,226.0 294.8,231.6 302.2,237.5 309.6,243.8 317.0,250.4 324.4,257.4 331.8,264.8 339.2,272.8 346.6,281.4 354.1,290.6 361.5,300.6 368.9,311.3 376.3,323.1" fill="none" stroke="#3b82f6" stroke-width="2.1"/>
+  <polyline points="65.0,105.5 72.4,111.5 79.8,117.3 87.2,123.0 94.6,128.5 102.1,133.9 109.5,139.2 116.9,144.4 124.3,149.6 131.7,154.8 139.1,160.1 146.5,165.3 153.9,170.6 161.4,176.0 168.8,181.5 176.2,187.1 183.6,192.8 191.0,198.7 198.4,204.8 205.8,211.2 213.2,217.8 220.6,224.7 228.1,231.9 235.5,239.5 242.9,247.5 250.3,256.1 257.7,265.2 265.1,274.9 272.5,285.4 279.9,296.6 287.4,308.9 294.8,322.2 302.2,335.0 309.6,335.0 317.0,335.0 324.4,335.0 331.8,335.0 339.2,335.0 346.6,335.0 354.1,335.0 361.5,335.0 368.9,335.0 376.3,335.0" fill="none" stroke="#8b5cf6" stroke-width="2.1"/>
+  <polyline points="65.0,105.5 72.4,111.9 79.8,118.1 87.2,124.2 94.6,130.0 102.1,135.8 109.5,141.6 116.9,147.2 124.3,152.9 131.7,158.6 139.1,164.3 146.5,170.0 153.9,175.8 161.4,181.8 168.8,187.9 176.2,194.1 183.6,200.5 191.0,207.2 198.4,214.1 205.8,221.3 213.2,228.9 220.6,236.8 228.1,245.2 235.5,254.1 242.9,263.5 250.3,273.7 257.7,284.6 265.1,296.3 272.5,309.1 279.9,323.0 287.4,335.0 294.8,335.0 302.2,335.0 309.6,335.0 317.0,335.0 324.4,335.0 331.8,335.0 339.2,335.0 346.6,335.0 354.1,335.0 361.5,335.0 368.9,335.0 376.3,335.0" fill="none" stroke="#ea580c" stroke-width="2.1"/>
+  <polyline points="65.0,105.5 72.4,112.2 79.8,118.8 87.2,125.1 94.6,131.3 102.1,137.5 109.5,143.5 116.9,149.6 124.3,155.6 131.7,161.7 139.1,167.8 146.5,173.9 153.9,180.2 161.4,186.7 168.8,193.3 176.2,200.1 183.6,207.1 191.0,214.4 198.4,222.1 205.8,230.1 213.2,238.5 220.6,247.4 228.1,256.9 235.5,266.9 242.9,277.8 250.3,289.4 257.7,302.0 265.1,315.8 272.5,330.8 279.9,335.0 287.4,335.0 294.8,335.0 302.2,335.0 309.6,335.0 317.0,335.0 324.4,335.0 331.8,335.0 339.2,335.0 346.6,335.0 354.1,335.0 361.5,335.0 368.9,335.0 376.3,335.0" fill="none" stroke="#dc2626" stroke-width="2.1"/>
+  <circle cx="361.5" cy="335.0" r="4.5" fill="#ea580c" stroke="#fff"/>
+  <rect x="75" y="261" width="152" height="66" fill="#fff" fill-opacity="0.93" stroke="#d1d5db" rx="3"/>
+  <line x1="81" y1="274" x2="97" y2="274" stroke="#3b82f6" stroke-width="2.1"/>
+  <text x="103" y="277" class="legend">φ₂/φ₁ = 10×</text>
+  <line x1="81" y1="289" x2="97" y2="289" stroke="#8b5cf6" stroke-width="2.1"/>
+  <text x="103" y="292" class="legend">φ₂/φ₁ = 30×</text>
+  <line x1="81" y1="304" x2="97" y2="304" stroke="#ea580c" stroke-width="2.1"/>
+  <text x="103" y="307" class="legend">φ₂/φ₁ = 50× (Witness 3)</text>
+  <line x1="81" y1="319" x2="97" y2="319" stroke="#dc2626" stroke-width="2.1"/>
+  <text x="103" y="322" class="legend">φ₂/φ₁ = 100×</text>
+  <text x="222.5" y="369" text-anchor="middle" class="axis-label">Elderly Vaccination Coverage v₂ (with v₁ = 10%)</text>
+  <text x="16" y="200.0" text-anchor="middle" transform="rotate(-90 16 200.0)" class="axis-label">Crude Unstratified VE (%) [True = 70%]</text>
+  <rect x="445" y="65" width="295" height="270" fill="#f9fafb" stroke="#d1d5db"/>
+  <line x1="445" y1="335.0" x2="740" y2="335.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="439" y="338.0" text-anchor="end" class="tick">-100%</text>
+  <line x1="445" y1="267.5" x2="740" y2="267.5" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="439" y="270.5" text-anchor="end" class="tick">-50%</text>
+  <line x1="445" y1="200.0" x2="740" y2="200.0" stroke="#dc2626" stroke-dasharray="3,3"/>
+  <text x="439" y="203.0" text-anchor="end" class="tick">0%</text>
+  <line x1="445" y1="132.5" x2="740" y2="132.5" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="439" y="135.5" text-anchor="end" class="tick">50%</text>
+  <line x1="445" y1="65.0" x2="740" y2="65.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="439" y="68.0" text-anchor="end" class="tick">100%</text>
+  <rect x="455.0" y="200.0" width="14" height="100.6" fill="#ef4444"/>
+  <rect x="471.0" y="200.0" width="14" height="22.0" fill="#f59e0b"/>
+  <rect x="487.0" y="143.5" width="14" height="56.5" fill="#0f766e"/>
+  <text x="477.0" y="351" text-anchor="middle" class="tick">10×</text>
+  <rect x="528.8" y="200.0" width="14" height="135.0" fill="#ef4444"/>
+  <rect x="544.8" y="200.0" width="14" height="135.0" fill="#f59e0b"/>
+  <rect x="560.8" y="200.0" width="14" height="24.5" fill="#0f766e"/>
+  <text x="550.8" y="351" text-anchor="middle" class="tick">30×</text>
+  <rect x="602.5" y="200.0" width="14" height="135.0" fill="#ef4444"/>
+  <rect x="618.5" y="200.0" width="14" height="135.0" fill="#f59e0b"/>
+  <rect x="634.5" y="200.0" width="14" height="67.8" fill="#0f766e"/>
+  <text x="624.5" y="351" text-anchor="middle" class="tick">50×</text>
+  <rect x="676.2" y="200.0" width="14" height="135.0" fill="#ef4444"/>
+  <rect x="692.2" y="200.0" width="14" height="135.0" fill="#f59e0b"/>
+  <rect x="708.2" y="200.0" width="14" height="120.4" fill="#0f766e"/>
+  <text x="698.2" y="351" text-anchor="middle" class="tick">100×</text>
+  <rect x="455" y="279" width="110" height="48" fill="#fff" fill-opacity="0.93" stroke="#d1d5db" rx="3"/>
+  <rect x="461" y="285" width="10" height="8" fill="#ef4444"/>
+  <text x="475" y="292" class="legend">True 70%</text>
+  <rect x="461" y="299" width="10" height="8" fill="#f59e0b"/>
+  <text x="475" y="306" class="legend">True 80%</text>
+  <rect x="461" y="313" width="10" height="8" fill="#0f766e"/>
+  <text x="475" y="320" class="legend">True 90%</text>
+  <text x="592.5" y="369" text-anchor="middle" class="axis-label">Age IFR Gradient φ₂ / φ₁ (at v₂ = 90%, v₁ = 10%)</text>
+</svg>

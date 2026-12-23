@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410">
+  <title>Figure 1: June 2021 Elderly-First Vaccination Asymmetry &amp; Post-Vaccination CFR Collapse</title>
+  <rect width="760" height="410" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2937; }
+    .title { font-size: 14.5px; font-weight: 700; }
+    .subtitle { font-size: 10.6px; fill: #4b5563; }
+    .axis-label { font-size: 11px; font-weight: 600; }
+    .tick { font-size: 9.6px; fill: #374151; }
+    .legend { font-size: 9.6px; }
+    .note { font-size: 9.2px; fill: #4b5563; }
+  </style>
+
+  <text x="20" y="24" class="title">Figure 1. Elderly-First Vaccination Rollout (OWID June 2021) &amp; CFR Collapse (JHU 2020→2021)</text>
+  <text x="20" y="40" class="subtitle">Left: Full-vaccination coverage in age 70–79 vs. young adults (June 2021). Right: Pre-vaccine 2020 CFR vs. H2 2021 Delta CFR across 14 nations.</text>
+  <rect x="78" y="65" width="290" height="290" fill="#f9fafb" stroke="#d1d5db"/>
+  <line x1="78.0" y1="65" x2="78.0" y2="355" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="78.0" y="370" text-anchor="middle" class="tick">0%</text>
+  <line x1="150.5" y1="65" x2="150.5" y2="355" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="150.5" y="370" text-anchor="middle" class="tick">25%</text>
+  <line x1="223.0" y1="65" x2="223.0" y2="355" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="223.0" y="370" text-anchor="middle" class="tick">50%</text>
+  <line x1="295.5" y1="65" x2="295.5" y2="355" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="295.5" y="370" text-anchor="middle" class="tick">75%</text>
+  <line x1="368.0" y1="65" x2="368.0" y2="355" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="368.0" y="370" text-anchor="middle" class="tick">100%</text>
+  <rect x="78" y="72.0" width="267.4" height="11" fill="#1d4ed8" rx="1.5"/>
+  <rect x="78" y="85.0" width="24.4" height="11" fill="#f59e0b" rx="1.5"/>
+  <text x="72" y="88.0" text-anchor="end" class="tick">Norway</text>
+  <text x="349.4" y="81.0" class="note">92%</text>
+  <rect x="78" y="113.4" width="274.1" height="11" fill="#1d4ed8" rx="1.5"/>
+  <rect x="78" y="126.4" width="18.0" height="11" fill="#f59e0b" rx="1.5"/>
+  <text x="72" y="129.4" text-anchor="end" class="tick">Spain</text>
+  <text x="356.1" y="122.4" class="note">94%</text>
+  <rect x="78" y="154.9" width="275.5" height="11" fill="#1d4ed8" rx="1.5"/>
+  <rect x="78" y="167.9" width="10.2" height="11" fill="#f59e0b" rx="1.5"/>
+  <text x="72" y="170.9" text-anchor="end" class="tick">Denmark</text>
+  <text x="357.5" y="163.9" class="note">95%</text>
+  <rect x="78" y="196.3" width="238.7" height="11" fill="#1d4ed8" rx="1.5"/>
+  <rect x="78" y="209.3" width="18.3" height="11" fill="#f59e0b" rx="1.5"/>
+  <text x="72" y="212.3" text-anchor="end" class="tick">Sweden</text>
+  <text x="320.7" y="205.3" class="note">82%</text>
+  <rect x="78" y="237.7" width="154.9" height="11" fill="#1d4ed8" rx="1.5"/>
+  <rect x="78" y="250.7" width="29.6" height="11" fill="#f59e0b" rx="1.5"/>
+  <text x="72" y="253.7" text-anchor="end" class="tick">Italy</text>
+  <text x="236.9" y="246.7" class="note">53%</text>
+  <rect x="78" y="279.1" width="220.4" height="11" fill="#1d4ed8" rx="1.5"/>
+  <rect x="78" y="292.1" width="29.3" height="11" fill="#f59e0b" rx="1.5"/>
+  <text x="72" y="295.1" text-anchor="end" class="tick">Belgium</text>
+  <text x="302.4" y="288.1" class="note">76%</text>
+  <rect x="78" y="320.6" width="202.7" height="11" fill="#1d4ed8" rx="1.5"/>
+  <rect x="78" y="333.6" width="25.5" height="11" fill="#f59e0b" rx="1.5"/>
+  <text x="72" y="336.6" text-anchor="end" class="tick">France</text>
+  <text x="284.7" y="329.6" class="note">70%</text>
+  <rect x="213" y="311" width="148" height="38" fill="#fff" fill-opacity="0.93" stroke="#d1d5db" rx="3"/>
+  <rect x="219" y="318" width="10" height="8" fill="#1d4ed8"/>
+  <text x="233" y="325" class="legend">Age 70–79 (June 2021)</text>
+  <rect x="219" y="332" width="10" height="8" fill="#f59e0b"/>
+  <text x="233" y="339" class="legend">Young adults (18–24)</text>
+  <text x="223.0" y="389" text-anchor="middle" class="axis-label">Full Vaccination Coverage (%)</text>
+  <rect x="455" y="65" width="285" height="290" fill="#f9fafb" stroke="#d1d5db"/>
+  <line x1="455.0" y1="65" x2="455.0" y2="355" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="455.0" y="370" text-anchor="middle" class="tick">0%</text>
+  <line x1="526.2" y1="65" x2="526.2" y2="355" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="526.2" y="370" text-anchor="middle" class="tick">1%</text>
+  <line x1="597.5" y1="65" x2="597.5" y2="355" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="597.5" y="370" text-anchor="middle" class="tick">2%</text>
+  <line x1="668.8" y1="65" x2="668.8" y2="355" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="668.8" y="370" text-anchor="middle" class="tick">3%</text>
+  <line x1="740.0" y1="65" x2="740.0" y2="355" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="740.0" y="370" text-anchor="middle" class="tick">4%</text>
+  <rect x="455" y="68.0" width="271.5" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="75.5" width="20.0" height="6.5" fill="#0f766e"/>
+  <text x="449" y="79.0" text-anchor="end" class="tick">UK</text>
+  <rect x="455" y="88.7" width="215.2" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="96.2" width="22.1" height="6.5" fill="#0f766e"/>
+  <text x="449" y="99.7" text-anchor="end" class="tick">Belgium</text>
+  <rect x="455" y="109.4" width="188.1" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="116.9" width="24.2" height="6.5" fill="#0f766e"/>
+  <text x="449" y="120.4" text-anchor="end" class="tick">Spain</text>
+  <rect x="455" y="130.1" width="172.4" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="137.6" width="22.8" height="6.5" fill="#0f766e"/>
+  <text x="449" y="141.1" text-anchor="end" class="tick">France</text>
+  <rect x="455" y="150.9" width="124.0" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="158.4" width="16.4" height="6.5" fill="#0f766e"/>
+  <text x="449" y="161.9" text-anchor="end" class="tick">Switz.</text>
+  <rect x="455" y="171.6" width="142.5" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="179.1" width="21.4" height="6.5" fill="#0f766e"/>
+  <text x="449" y="182.6" text-anchor="end" class="tick">Sweden</text>
+  <rect x="455" y="192.3" width="250.8" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="199.8" width="37.8" height="6.5" fill="#0f766e"/>
+  <text x="449" y="203.3" text-anchor="end" class="tick">Italy</text>
+  <rect x="455" y="213.0" width="56.3" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="220.5" width="10.0" height="6.5" fill="#0f766e"/>
+  <text x="449" y="224.0" text-anchor="end" class="tick">Denmark</text>
+  <rect x="455" y="233.7" width="62.7" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="241.2" width="13.5" height="6.5" fill="#0f766e"/>
+  <text x="449" y="244.7" text-anchor="end" class="tick">Norway</text>
+  <rect x="455" y="254.4" width="105.5" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="261.9" width="27.1" height="6.5" fill="#0f766e"/>
+  <text x="449" y="265.4" text-anchor="end" class="tick">Japan</text>
+  <rect x="455" y="275.1" width="136.8" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="282.6" width="43.5" height="6.5" fill="#0f766e"/>
+  <text x="449" y="286.1" text-anchor="end" class="tick">Germany</text>
+  <rect x="455" y="295.9" width="110.4" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="303.4" width="54.1" height="6.5" fill="#0f766e"/>
+  <text x="449" y="306.9" text-anchor="end" class="tick">S. Korea</text>
+  <rect x="455" y="316.6" width="123.3" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="324.1" width="75.5" height="6.5" fill="#0f766e"/>
+  <text x="449" y="327.6" text-anchor="end" class="tick">US</text>
+  <rect x="455" y="337.3" width="194.5" height="6.5" fill="#dc2626"/>
+  <rect x="455" y="344.8" width="187.4" height="6.5" fill="#0f766e"/>
+  <text x="449" y="348.3" text-anchor="end" class="tick">Chile</text>
+  <rect x="591" y="73" width="141" height="38" fill="#fff" fill-opacity="0.93" stroke="#d1d5db" rx="3"/>
+  <rect x="597" y="80" width="10" height="7" fill="#dc2626"/>
+  <text x="611" y="86" class="legend">Pre-vax CFR (2020)</text>
+  <rect x="597" y="94" width="10" height="7" fill="#0f766e"/>
+  <text x="611" y="100" class="legend">Post-vax CFR (H2 2021)</text>
+  <text x="597.5" y="389" text-anchor="middle" class="axis-label">Observed Case-Fatality Ratio (%)</text>
+</svg>

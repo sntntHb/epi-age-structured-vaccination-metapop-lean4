@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization or open-data validation suite, please cite it using the metadata below."
+title: "Age-Structured Optimal Priority Vaccination, Simpson's Paradox in Crude Vaccine Effectiveness, and Metapopulation Border-Control Thresholds: Lean 4 Formalization and OWID/JHU Multi-Country Open-Data Validation"
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/sntntHb/epi-age-structured-vaccination-metapop-lean4"
+url: "https://github.com/sntntHb/epi-age-structured-vaccination-metapop-lean4"
+authors:
+  - family-names: "Takeyama"
+    given-names: "Keito"
+abstract: >-
+  Standalone Lean 4.36.0 (Init-only, 1,697 lines, 165 theorems, 42 definitions, 503 audited
+  declarations, zero external imports, zero warnings, standard axioms [propext, Classical.choice,
+  Quot.sound] only) formalization and multi-country open-data validation study analyzing the exact
+  2x2 next-generation matrix M-matrix criterion, scarce-vaccine Core-First vs. Elderly-First
+  priority phase transition, Simpson's Paradox underestimation and negative sign reversal in crude
+  vaccine effectiveness, and 2-patch metapopulation border-control ceilings, evaluated against OWID
+  age-stratified vaccination and JHU CSSE Global COVID-19 datasets.
+keywords:
+  - mathematical-epidemiology
+  - lean4
+  - vaccine-prioritization
+  - next-generation-matrix
+  - simpsons-paradox
+  - metapopulation
+  - border-control
+  - open-data-validation
